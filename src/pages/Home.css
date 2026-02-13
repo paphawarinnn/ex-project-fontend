@@ -1,0 +1,237 @@
+.home-container {
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hero-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.search-input {
+  padding: 0.5rem;
+  width: 300px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.search-btn {
+  padding: 0.5rem 1rem;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.popular-keywords {
+  margin-top: 1rem;
+}
+
+.keyword-tag {
+  margin: 0.25rem;
+  padding: 0.4rem 0.8rem;
+  background-color: #f3f3f3;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.features-section {
+  margin-top: 2rem;
+}
+
+.features-grid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.feature-card {
+  background-color: #fafafa;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.cta-section {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.cta-buttons .btn {
+  margin: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 40px 0;
+  padding: 0 20px;
+}
+
+.feature-card {
+  flex: 1;
+  min-width: 250px;
+  background-color: #fff8f8;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.feature-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+.feature-card p {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* ปุ่มหัวใจและระฆัง แบบ Shopee (เปลี่ยนสีได้ สมูท) */
+.product-buttons {
+  display: flex;
+  gap: 5px;
+  margin-top: 1px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.btn-favorite,
+.btn-alert {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  font-size: 28px !important; /* ปรับขนาดไอคอนโดยตรง */
+  line-height: 1 !important;
+  cursor: pointer;
+  padding: 2px !important;
+  margin: 0 !important;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  width: auto !important;
+  height: auto !important;
+  min-width: auto !important;
+  min-height: auto !important;
+  border-radius: 0 !important;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+}
+
+/* ลบ focus outline ทั้งหมด */
+.btn-favorite:focus,
+.btn-alert:focus,
+.btn-favorite:active,
+.btn-alert:active {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* หัวใจ - ปกติเป็นสีเทาอ่อน */
+.btn-favorite {
+  color: #d1d5db !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* หัวใจ - เมื่อกดเป็นสีแดงเต็ม */
+.btn-favorite.active {
+  color: #ef4444 !important;
+  text-shadow: 0 2px 4px rgba(239, 68, 68, 0.3);
+}
+
+/* ระฆัง - ปกติเป็นสีเทาอ่อน */
+.btn-alert {
+  color: #d1d5db !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* ระฆัง - เมื่อกดเป็นสีเหลืองทอง */
+.btn-alert.active {
+  color: #f59e0b !important;
+  text-shadow: 0 2px 4px rgba(245, 158, 11, 0.3);
+}
+
+/* Hover effect แบบสมูท */
+.btn-favorite:hover:not(.active) {
+  color: #f87171 !important;
+  transform: scale(1.15) rotate(-5deg);
+  text-shadow: 0 2px 8px rgba(248, 113, 113, 0.4);
+}
+
+.btn-alert:hover:not(.active) {
+  color: #fbbf24 !important;
+  transform: scale(1.15) rotate(5deg);
+  text-shadow: 0 2px 8px rgba(251, 191, 36, 0.4);
+}
+
+/* เมื่อ active ให้มี animation เล็กน้อย */
+.btn-favorite.active,
+.btn-alert.active {
+  transform: scale(1.1);
+}
+
+/* Animation เมื่อคลิก */
+.btn-favorite:active,
+.btn-alert:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
+
+/* ปุ่มลิงก์เต็มแถบล่าง */
+.product-actions {
+  margin-top: 12px;
+}
+
+.btn-link {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.btn-link:hover {
+  background-color: #0056b3;
+}
